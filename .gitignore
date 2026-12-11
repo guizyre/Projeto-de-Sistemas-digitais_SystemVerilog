@@ -1,0 +1,34 @@
+# Quartus Prime / Intel FPGA build artifacts
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+simulation/
+*.rpt
+*.pin
+*.sof
+*.pof
+*.jic
+*.rbf
+*.smsg
+*.summary
+*.done
+*.qws
+*.bak
+*.ddb
+*.eqn
+*.fld
+*.html_files/
+
+# Simulation outputs
+*.vcd
+*.vvp
+simv
+simv.daidir/
+csrc/
+*.log
+*.key
+ucli.key
+DVEfiles/
+verdiLog/
+novas.*
